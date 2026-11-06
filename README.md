@@ -1,4 +1,4 @@
-# percepción del riesgo de las apuestas en línea en jóvenes
+# Percepción del riesgo de las apuestas en línea en jóvenes
 Proyecto de la asignatura **Informática para el Trabajo Social**, Universidad de Cádiz.
 ## De qué trata
 Este trabajo aborda la **ludopatía digital y la baja percepción del riesgo** ante las apuestas online en los **jóvenes**, analizándolo desde el **Trabajo Social**. Va dirigido a la **comunidad académica de la UCA** para proponer estrategias de prevención e intervención socioeducativa frente a esta vulnerabilidad.
